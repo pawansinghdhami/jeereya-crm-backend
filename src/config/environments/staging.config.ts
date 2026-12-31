@@ -1,6 +1,6 @@
 export const stagingConfig = {
     app: {
-        environment: "staging",
+        environment: 'staging',
         debug: false,
     },
 };

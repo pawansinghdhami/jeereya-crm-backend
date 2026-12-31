@@ -1,6 +1,6 @@
 export const productionConfig = {
     app: {
-        environment: "production",
+        environment: 'production',
         debug: false,
     },
 };

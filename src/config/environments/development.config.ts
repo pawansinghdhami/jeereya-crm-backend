@@ -1,6 +1,6 @@
 export const developmentConfig = {
     app: {
-        environment: "development",
+        environment: 'development',
         debug: true,
     },
 };
